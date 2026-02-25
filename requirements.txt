@@ -4,4 +4,5 @@ scip
 matplotlib
 pytest
 playwright
-
+pytest-playwright
+pytest-mark-count
